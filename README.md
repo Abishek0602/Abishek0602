@@ -2,13 +2,13 @@
 
 ### Blockchain Developer \| Smart Contract Engineer \| DApp Developer
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://abishek-portfolio-sigma.vercel.app/)
+[![Portfol](https://img.shields.io/badge/Portfolio-View%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://abishek-portfolio-sigma.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aabishek2106@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
 ------------------------------------------------------------------------
 
-## 👋 About Me
+<!-- ## 👋 About Me
 
 Blockchain Developer with **1.8 years of hands-on experience**
 designing, developing, and deploying smart contracts and decentralized
@@ -24,7 +24,7 @@ contract reviews, gas optimization, and blockchain integrations.
 - 🔐 Interests: DeFi, protocol integrations, contract security, and
   tokenization.
 - 🌐 Portfolio:
-  [abishek-portfolio-sigma.vercel.app](https://abishek-portfolio-sigma.vercel.app/)
+  [abishek-portfolio-sigma.vercel.app](https://abishek-portfolio-sigma.vercel.app/) -->
 
 
 ## 🧑‍💻 Technical Skills
@@ -77,7 +77,7 @@ contract reviews, gas optimization, and blockchain integrations.
 
 ------------------------------------------------------------------------
 
-## 💼 Professional Experience
+<!-- ## 💼 Professional Experience
 
 ### Associate Blockchain Developer — FABC LLC
 
@@ -135,7 +135,7 @@ Chennai Institute of Technology, Chennai
 - **Portfolio:**
   [abishek-portfolio-sigma.vercel.app](https://abishek-portfolio-sigma.vercel.app/)
 
-------------------------------------------------------------------------
+------------------------------------------------------------------------ -->
 
 *Building secure, useful, and decentralized solutions — one smart
 contract at a time.*
